@@ -1,43 +1,33 @@
-const CardSvg = ({ className }) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    className={className}
-    fill="none"
-  >
-    <foreignObject width={542} height={653.157} x={-15} y={-15}>
-      <div
-        xmlns="http://www.w3.org/1999/xhtml"
-        style={{
-          backdropFilter: "blur(7.5px)",
-          clipPath: "url(#a)",
-          height: "100%",
-          width: "100%",
-        }}
+const CardSvg = ({ className }) => {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 512 624"
+      preserveAspectRatio="none"
+      className={className}
+      fill="none"
+    >
+      <path
+        d="M0.5 62.218C0.5 21.665 40.342 -7.51 79.691 2.47C133.868 16.21 205.805 30.934 263.007 30.157C315.825 29.44 381.619 15.626 432.31 2.632C471.644 -7.451 511.5 21.694 511.5 62.259V563.157C511.5 596.018 484.861 622.657 452 622.657H60C27.139 622.657 0.5 596.018 0.5 563.157V62.218Z"
+        fill="rgba(255,255,255,0.05)"
+        stroke="url(#cardGradient)"
       />
-    </foreignObject>
-    <path
-      fill="#fff"
-      fillOpacity={0.05}
-      stroke="url(#b)"
-      d="M.5 62.218C.5 21.665 40.342-7.51 79.691 2.47c54.177 13.74 126.114 28.464 183.316 27.687 52.818-.717 118.612-14.531 169.303-27.525 39.334-10.083 79.19 19.062 79.19 59.627v500.898c0 32.861-26.639 59.5-59.5 59.5H60c-32.86 0-59.5-26.639-59.5-59.5V62.217Z"
-      data-figma-bg-blur-radius={15}
-    />
-    <defs>
-      <linearGradient
-        id="b"
-        x1={32.5}
-        x2={459.5}
-        y1={25.157}
-        y2={609.157}
-        gradientUnits="userSpaceOnUse"
-      >
-        <stop stopColor="#fff" />
-        <stop offset={1} />
-      </linearGradient>
-      <clipPath id="a" transform="translate(15 15)">
-        <path d="M.5 62.218C.5 21.665 40.342-7.51 79.691 2.47c54.177 13.74 126.114 28.464 183.316 27.687 52.818-.717 118.612-14.531 169.303-27.525 39.334-10.083 79.19 19.062 79.19 59.627v500.898c0 32.861-26.639 59.5-59.5 59.5H60c-32.86 0-59.5-26.639-59.5-59.5V62.217Z" />
-      </clipPath>
-    </defs>
-  </svg>
-)
-export default CardSvg
+
+      <defs>
+        <linearGradient
+          id="cardGradient"
+          x1="32.5"
+          y1="25.157"
+          x2="459.5"
+          y2="609.157"
+          gradientUnits="userSpaceOnUse"
+        >
+          <stop stopColor="white" />
+          <stop offset="1" stopColor="rgba(255,255,255,0.15)" />
+        </linearGradient>
+      </defs>
+    </svg>
+  );
+};
+
+export default CardSvg;

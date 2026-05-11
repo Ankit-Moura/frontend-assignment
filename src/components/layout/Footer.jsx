@@ -1,5 +1,5 @@
 export default function Footer(){
-    return <footer className="h-[30vh] bg-green-500">
+    return <footer className="h-[40vh] bg-[#1B2316]">
         FOOTER
     </footer>
 }

@@ -127,9 +127,10 @@ useEffect(() => {
   </div> 
        </div>
 
-      <div className="relative w-lg h-[624px] mt-20">
+      <div className="relative w-lg h-[624px] mt-20 ">
       
-      
+      <div
+    className="glass-card-mask"/>
       <CardSvg className="absolute inset-0 w-full h-full"/>
 
       <div className="absolute inset-0 z-10 p-6 ">
@@ -197,8 +198,8 @@ useEffect(() => {
     Our Trendy Plants
   </h3>
 
-  <div className="absolute  right-0 top-2.5 h-8 w-8 border-r-2 border-t-2 border-yellow-300" />
-  <div className="absolute  bottom-0 left-0 h-8 w-8 border-b-2 border-l-2 border-yellow-300" />
+  <div className="absolute  right-0 top-2.5 h-8 w-8 border-r-2 border-t-2 border-[#8C8959]" />
+  <div className="absolute  bottom-0 left-0 h-8 w-8 border-b-2 border-l-2 border-[#8C8959]" />
 
 
     </div>
