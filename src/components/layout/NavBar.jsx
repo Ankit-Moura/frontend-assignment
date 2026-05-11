@@ -59,7 +59,7 @@ export default function NavBar() {
           </a>
         </div>
 
-        {/* RIGHT — Icons */}
+        
         <div className="flex items-center gap-5 text-white">
           
         <div className="w-6 h-6 cursor-pointer hover:text-green-300">
